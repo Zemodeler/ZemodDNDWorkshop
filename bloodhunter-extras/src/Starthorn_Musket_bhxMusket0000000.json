@@ -82,8 +82,8 @@
     "proficient": null,
     "magicalBonus": null,
     "activities": {
-      "bhxMusketShot00": {
-        "_id": "bhxMusketShot00",
+      "bhxMusketShot000": {
+        "_id": "bhxMusketShot000",
         "type": "attack",
         "name": "Shot",
         "activation": {

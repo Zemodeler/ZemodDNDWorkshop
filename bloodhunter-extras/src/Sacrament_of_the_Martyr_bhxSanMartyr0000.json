@@ -1,14 +1,14 @@
 {
-  "_id": "bhxSanWing0000000",
-  "name": "Interceding Wing",
+  "_id": "bhxSanMartyr0000",
+  "name": "Sacrament of the Martyr",
   "type": "feat",
-  "img": "icons/magic/holy/angel-winged-humanoid-blue.webp",
+  "img": "icons/magic/holy/praying-hands-glowing-yellow.webp",
   "ownership": {
     "default": 0
   },
   "system": {
     "description": {
-      "value": "<p>As a reaction when a creature you can see within 30 feet takes damage, you reduce that damage by one Hemocraft die roll (@scale.blood-hunter.hemocraft-die) plus your Intelligence modifier, and you take Necrotic damage equal to half the amount prevented. If the damage is reduced to 0, that creature also regains hit points equal to your Intelligence modifier. Either way, the attacker has Disadvantage on its next attack roll against that creature before the start of your next turn.</p><p>You can use this a number of times equal to your Proficiency Bonus, regaining all uses on a Long Rest.</p>",
+      "value": "<p>When you take damage from a Blood Hunter or Order feature, one creature other than you within 30 feet regains hit points equal to your Intelligence modifier.</p><p>While Ascendant Saint is active, when an Order feature makes a creature other than you regain hit points, you may choose a second creature within 30 feet to regain the same amount.</p><p>Once per Long Rest, when you're reduced to 0 hit points but not killed outright, you can drop to 1 hit point instead, and up to three creatures you choose within 30 feet regain hit points equal to three Hemocraft die rolls plus your Intelligence modifier.</p>",
       "chat": ""
     },
     "source": {
@@ -19,7 +19,7 @@
       "rules": "2024"
     },
     "uses": {
-      "max": "@prof",
+      "max": "1",
       "spent": 0,
       "recovery": [
         {
@@ -32,93 +32,17 @@
       "value": "class",
       "subtype": ""
     },
-    "requirements": "Order of the Sanctified 7",
+    "requirements": "Order of the Sanctified 18",
     "properties": [],
     "activities": {
-      "bhxSanWingAct000": {
-        "_id": "bhxSanWingAct000",
-        "type": "utility",
-        "name": "Interceding Wing",
-        "activation": {
-          "type": "reaction",
-          "value": null,
-          "condition": "A creature you can see within 30 feet takes damage",
-          "override": false
-        },
-        "consumption": {
-          "targets": [
-            {
-              "type": "itemUses",
-              "target": "",
-              "value": "1",
-              "scaling": {
-                "mode": "",
-                "formula": ""
-              }
-            }
-          ],
-          "scaling": {
-            "allowed": false,
-            "max": ""
-          },
-          "spellSlot": false
-        },
-        "description": {
-          "chatFlavor": ""
-        },
-        "duration": {
-          "concentration": false,
-          "value": "",
-          "units": "",
-          "special": "",
-          "override": false
-        },
-        "effects": [],
-        "range": {
-          "units": "ft",
-          "value": "30",
-          "special": "",
-          "override": false
-        },
-        "target": {
-          "template": {
-            "count": "",
-            "contiguous": false,
-            "type": "",
-            "size": "",
-            "width": "",
-            "height": "",
-            "units": ""
-          },
-          "affects": {
-            "count": "1",
-            "type": "creature",
-            "choice": false,
-            "special": ""
-          },
-          "prompt": true,
-          "override": false
-        },
-        "uses": {
-          "spent": 0,
-          "recovery": []
-        },
-        "sort": 0,
-        "roll": {
-          "prompt": false,
-          "visible": false,
-          "name": "Damage Reduction",
-          "formula": "@scale.blood-hunter.hemocraft-die + @abilities.int.mod"
-        }
-      },
-      "bhxWingHeal00000": {
-        "_id": "bhxWingHeal00000",
+      "bhxMartyrHeal000": {
+        "_id": "bhxMartyrHeal000",
         "type": "heal",
-        "name": "Ward Healing",
+        "name": "Martyr Healing",
         "activation": {
           "type": "special",
           "value": null,
-          "condition": "If the damage is reduced to 0",
+          "condition": "You take damage from a Blood Hunter or Order feature",
           "override": false
         },
         "consumption": {
@@ -187,10 +111,97 @@
             "formula": ""
           }
         }
+      },
+      "bhxSanMartyrAct0": {
+        "_id": "bhxSanMartyrAct0",
+        "type": "heal",
+        "name": "Martyr's Last Stand",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "condition": "Reduced to 0 HP but not killed: drop to 1 HP; up to three creatures within 30 feet regain this much",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "",
+          "special": "",
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": ""
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "sort": 0,
+        "healing": {
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "(@scale.blood-hunter.hemocraft-die) + (@scale.blood-hunter.hemocraft-die) + (@scale.blood-hunter.hemocraft-die) + @abilities.int.mod"
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          }
+        }
       }
     },
     "enchant": {},
-    "identifier": "interceding-wing"
+    "identifier": "sacrament-of-the-martyr"
   },
   "flags": {},
   "effects": [],
@@ -206,5 +217,5 @@
     "lastModifiedBy": "bhextrasbuilder0",
     "exportSource": null
   },
-  "_key": "!items!bhxSanWing0000000"
+  "_key": "!items!bhxSanMartyr0000"
 }

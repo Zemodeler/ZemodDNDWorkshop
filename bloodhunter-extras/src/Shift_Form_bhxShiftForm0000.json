@@ -1,67 +1,52 @@
 {
-  "_id": "bhxVesSemblance00",
-  "name": "Semblance of Life",
+  "_id": "bhxShiftForm0000",
+  "name": "Shift Form",
   "type": "feat",
-  "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
+  "img": "modules/bloodhunter-extras/assets/starthorn-shift.webp",
   "ownership": {
     "default": 0
   },
   "system": {
     "description": {
-      "value": "<p>While your vestige is within 90 feet, as a Magic action you can reshape it for 1 hour into a spirit: Celestial Spirit (Summon Celestial), Fiendish Spirit (Summon Fiend) or Undead Spirit (Summon Undead), with a spell level equal to half your Warlock level (rounded down, max 9). The spirit's stat block replaces the vestige's, but it keeps its personality, Divine Power, hit points and Hit Dice. It gains Temporary Hit Points equal to the spirit's hit points; the transformation ends early when they're gone. Once per Long Rest.</p>",
+      "value": "<p><strong>Level 3 unlock.</strong> As a bonus action, your Starthorn changes between Musket form (4 rounds, heavy hitter) and Revolver form (6 rounds, faster and lighter). Swap the equipped weapon item; any rounds still loaded are returned to your Starthorn Rounds stack.</p><p><em>Manual step: adjust the loaded counts when swapping.</em></p>",
       "chat": ""
     },
     "source": {
-      "custom": "Homebrew / Arcana Unleashed (paraphrased)",
+      "custom": "Blood Hunter Extras",
       "book": "",
       "page": "",
       "license": "",
       "rules": "2024"
     },
     "uses": {
-      "max": "1",
+      "max": "",
       "spent": 0,
-      "recovery": [
-        {
-          "period": "lr",
-          "type": "recoverAll"
-        }
-      ]
+      "recovery": []
     },
     "type": {
       "value": "class",
       "subtype": ""
     },
-    "requirements": "Vestige Patron 14",
+    "requirements": "",
     "properties": [],
     "activities": {
-      "bhxVesSemAct0000": {
-        "_id": "bhxVesSemAct0000",
+      "bhxShiftAct00000": {
+        "_id": "bhxShiftAct00000",
         "type": "utility",
-        "name": "Semblance of Life",
+        "name": "Shift Form",
         "activation": {
-          "type": "action",
+          "type": "bonus",
           "value": null,
           "condition": "",
           "override": false
         },
         "consumption": {
-          "targets": [
-            {
-              "type": "itemUses",
-              "target": "",
-              "value": "1",
-              "scaling": {
-                "mode": "",
-                "formula": ""
-              }
-            }
-          ],
+          "targets": [],
           "scaling": {
             "allowed": false,
             "max": ""
           },
-          "spellSlot": false
+          "spellSlot": true
         },
         "description": {
           "chatFlavor": ""
@@ -69,7 +54,7 @@
         "duration": {
           "concentration": false,
           "value": "",
-          "units": "",
+          "units": "inst",
           "special": "",
           "override": false
         },
@@ -91,7 +76,7 @@
           },
           "affects": {
             "count": "",
-            "type": "",
+            "type": "self",
             "choice": false,
             "special": ""
           },
@@ -106,12 +91,12 @@
       }
     },
     "enchant": {},
-    "identifier": "semblance-of-life"
+    "identifier": "shift-form"
   },
   "flags": {},
   "effects": [],
   "folder": null,
-  "sort": 0,
+  "sort": 3,
   "_stats": {
     "duplicateSource": null,
     "coreVersion": "14",
@@ -122,5 +107,5 @@
     "lastModifiedBy": "bhextrasbuilder0",
     "exportSource": null
   },
-  "_key": "!items!bhxVesSemblance00"
+  "_key": "!items!bhxShiftForm0000"
 }

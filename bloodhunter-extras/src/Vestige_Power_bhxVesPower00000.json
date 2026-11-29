@@ -1,5 +1,5 @@
 {
-  "_id": "bhxVesPower000000",
+  "_id": "bhxVesPower00000",
   "name": "Vestige Power",
   "type": "feat",
   "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
@@ -47,5 +47,5 @@
     "lastModifiedBy": "bhextrasbuilder0",
     "exportSource": null
   },
-  "_key": "!items!bhxVesPower000000"
+  "_key": "!items!bhxVesPower00000"
 }

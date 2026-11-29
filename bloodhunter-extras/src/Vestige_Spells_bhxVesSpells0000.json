@@ -1,5 +1,5 @@
 {
-  "_id": "bhxVesSpells00000",
+  "_id": "bhxVesSpells0000",
   "name": "Vestige Spells",
   "type": "feat",
   "img": "icons/magic/symbols/runes-star-pentagon-blue.webp",
@@ -47,5 +47,5 @@
     "lastModifiedBy": "bhextrasbuilder0",
     "exportSource": null
   },
-  "_key": "!items!bhxVesSpells00000"
+  "_key": "!items!bhxVesSpells0000"
 }

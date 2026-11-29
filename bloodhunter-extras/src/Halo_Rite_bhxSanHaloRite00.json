@@ -1,14 +1,14 @@
 {
-  "_id": "bhxSanBenedict000",
-  "name": "Sanguine Benediction",
+  "_id": "bhxSanHaloRite00",
+  "name": "Halo Rite",
   "type": "feat",
-  "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+  "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
   "ownership": {
     "default": 0
   },
   "system": {
     "description": {
-      "value": "<p>When you use Blood Maledict, one creature other than you within 30 feet regains hit points equal to one roll of your Hemocraft die (@scale.blood-hunter.hemocraft-die) plus your Intelligence modifier. A creature can benefit from this once per turn.</p><p>As an action, you can take Necrotic damage equal to one Hemocraft die roll (this damage can't be reduced in any way) to touch a creature and end one disease or one of these conditions on it: Blinded, Deafened, Paralyzed, or Poisoned.</p>",
+      "value": "<p>When you activate a Crimson Rite you can make its damage Radiant (the rite's usual damage type if it is already Radiant). While the rite lasts your weapon sheds bright light in a 10-foot radius and dim light for another 10 feet, your veins and scars glow, and you have Advantage on Charisma (Persuasion) checks against Celestials and against clerics and paladins of good deities who can see the glow.</p><p>While a rite is active on your weapon, once per turn when you hit with it, one creature other than you within 30 feet regains hit points equal to your Intelligence modifier (@abilities.int.mod).</p>",
       "chat": ""
     },
     "source": {
@@ -30,14 +30,77 @@
     "requirements": "Order of the Sanctified 3",
     "properties": [],
     "activities": {
-      "bhxBenHeal000000": {
-        "_id": "bhxBenHeal000000",
-        "type": "heal",
-        "name": "Benediction Healing",
+      "bhxHaloToggle000": {
+        "_id": "bhxHaloToggle000",
+        "type": "utility",
+        "name": "Radiant Halo",
         "activation": {
           "type": "special",
           "value": null,
-          "condition": "When you use Blood Maledict",
+          "condition": "Activate with a Crimson Rite; delete the effect to end it",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "",
+          "special": "",
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "bhxEffHalo000000"
+          }
+        ],
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": ""
+          },
+          "affects": {
+            "count": "",
+            "type": "self",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "sort": 0
+      },
+      "bhxHaloHeal00000": {
+        "_id": "bhxHaloHeal00000",
+        "type": "heal",
+        "name": "Halo Healing",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "condition": "Once per turn when you hit with the rite-enchanted weapon",
           "override": false
         },
         "consumption": {
@@ -98,7 +161,7 @@
           ],
           "custom": {
             "enabled": true,
-            "formula": "@scale.blood-hunter.hemocraft-die + @abilities.int.mod"
+            "formula": "@abilities.int.mod"
           },
           "scaling": {
             "mode": "",
@@ -106,97 +169,48 @@
             "formula": ""
           }
         }
-      },
-      "bhxBenTouch000000": {
-        "_id": "bhxBenTouch000000",
-        "type": "damage",
-        "name": "Cleansing Touch (your Necrotic cost)",
-        "activation": {
-          "type": "action",
-          "value": null,
-          "condition": "Take this damage, then touch a creature to end a disease or Blinded, Deafened, Paralyzed or Poisoned",
-          "override": false
-        },
-        "consumption": {
-          "targets": [],
-          "scaling": {
-            "allowed": false,
-            "max": ""
-          },
-          "spellSlot": false
-        },
-        "description": {
-          "chatFlavor": ""
-        },
-        "duration": {
-          "concentration": false,
-          "value": "",
-          "units": "",
-          "special": "",
-          "override": false
-        },
-        "effects": [],
-        "range": {
-          "units": "self",
-          "special": "",
-          "override": false
-        },
-        "target": {
-          "template": {
-            "count": "",
-            "contiguous": false,
-            "type": "",
-            "size": "",
-            "width": "",
-            "height": "",
-            "units": ""
-          },
-          "affects": {
-            "count": "",
-            "type": "self",
-            "choice": false,
-            "special": ""
-          },
-          "prompt": true,
-          "override": false
-        },
-        "uses": {
-          "spent": 0,
-          "recovery": []
-        },
-        "sort": 0,
-        "damage": {
-          "critical": {
-            "allow": false,
-            "bonus": ""
-          },
-          "parts": [
-            {
-              "number": null,
-              "denomination": null,
-              "bonus": "",
-              "types": [
-                "necrotic"
-              ],
-              "custom": {
-                "enabled": true,
-                "formula": "@scale.blood-hunter.hemocraft-die"
-              },
-              "scaling": {
-                "mode": "",
-                "number": null,
-                "formula": ""
-              }
-            }
-          ]
-        }
       }
     },
     "enchant": {},
-    "identifier": "sanguine-benediction"
+    "identifier": "halo-rite"
   },
   "flags": {},
-  "effects": [],
+  "effects": [
+    {
+      "_id": "bhxEffHalo000000",
+      "name": "Halo Rite",
+      "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
+      "type": "base",
+      "changes": [],
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "seconds": null,
+        "rounds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "flags": {
+        "bloodhunter-extras": {
+          "light": {
+            "bright": 10,
+            "dim": 20,
+            "color": "#ffe9a8",
+            "alpha": 0.4
+          }
+        }
+      },
+      "sort": 0,
+      "_key": "!items.effects!bhxSanHaloRite00.bhxEffHalo000000"
+    }
+  ],
   "folder": null,
   "sort": 0,
   "_stats": {
@@ -209,5 +223,5 @@
     "lastModifiedBy": "bhextrasbuilder0",
     "exportSource": null
   },
-  "_key": "!items!bhxSanBenedict000"
+  "_key": "!items!bhxSanHaloRite00"
 }

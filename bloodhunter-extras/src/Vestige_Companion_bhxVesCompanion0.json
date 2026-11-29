@@ -1,5 +1,5 @@
 {
-  "_id": "bhxVesCompanion00",
+  "_id": "bhxVesCompanion0",
   "name": "Vestige Companion",
   "type": "feat",
   "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
@@ -47,5 +47,5 @@
     "lastModifiedBy": "bhextrasbuilder0",
     "exportSource": null
   },
-  "_key": "!items!bhxVesCompanion00"
+  "_key": "!items!bhxVesCompanion0"
 }

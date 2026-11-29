@@ -1,14 +1,14 @@
 {
-  "_id": "bhxSanHaloRite0000",
-  "name": "Halo Rite",
+  "_id": "bhxSanSaint00000",
+  "name": "Ascendant Saint",
   "type": "feat",
-  "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
+  "img": "icons/magic/holy/angel-wings-gray.webp",
   "ownership": {
     "default": 0
   },
   "system": {
     "description": {
-      "value": "<p>When you activate a Crimson Rite you can make its damage Radiant (the rite's usual damage type if it is already Radiant). While the rite lasts your weapon sheds bright light in a 10-foot radius and dim light for another 10 feet, your veins and scars glow, and you have Advantage on Charisma (Persuasion) checks against Celestials and against clerics and paladins of good deities who can see the glow.</p><p>While a rite is active on your weapon, once per turn when you hit with it, one creature other than you within 30 feet regains hit points equal to your Intelligence modifier (@abilities.int.mod).</p>",
+      "value": "<p>As a bonus action you ascend for 1 minute (once per Long Rest). For the duration:</p><ul><li>You gain a flying speed equal to your walking speed.</li><li>You shed bright light in a 20-foot radius and dim light for another 20 feet.</li><li>Once per turn when you deal Crimson Rite damage, one creature within 30 feet regains hit points equal to one Hemocraft die roll plus your Intelligence modifier.</li><li>Interceding Wing reduces damage by an additional Hemocraft die roll.</li><li>Creatures you choose within 10 feet have Advantage on saving throws against being Charmed or Frightened.</li><li>Hit points regained from your Order features above a creature's maximum become Temporary Hit Points.</li></ul>",
       "chat": ""
     },
     "source": {
@@ -19,29 +19,44 @@
       "rules": "2024"
     },
     "uses": {
-      "max": "",
+      "max": "1",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
     },
     "type": {
       "value": "class",
       "subtype": ""
     },
-    "requirements": "Order of the Sanctified 3",
+    "requirements": "Order of the Sanctified 15",
     "properties": [],
     "activities": {
-      "bhxHaloToggle0000": {
-        "_id": "bhxHaloToggle0000",
+      "bhxSanSaintAct00": {
+        "_id": "bhxSanSaintAct00",
         "type": "utility",
-        "name": "Radiant Halo",
+        "name": "Ascend",
         "activation": {
-          "type": "special",
+          "type": "bonus",
           "value": null,
-          "condition": "Activate with a Crimson Rite; delete the effect to end it",
+          "condition": "",
           "override": false
         },
         "consumption": {
-          "targets": [],
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
           "scaling": {
             "allowed": false,
             "max": ""
@@ -53,14 +68,14 @@
         },
         "duration": {
           "concentration": false,
-          "value": "",
-          "units": "",
+          "value": "1",
+          "units": "minute",
           "special": "",
           "override": false
         },
         "effects": [
           {
-            "_id": "bhxEffHalo0000000"
+            "_id": "bhxEffSaint00000"
           }
         ],
         "range": {
@@ -93,14 +108,14 @@
         },
         "sort": 0
       },
-      "bhxHaloHeal00000": {
-        "_id": "bhxHaloHeal00000",
+      "bhxSaintHeal0000": {
+        "_id": "bhxSaintHeal0000",
         "type": "heal",
-        "name": "Halo Healing",
+        "name": "Saint Healing",
         "activation": {
           "type": "special",
           "value": null,
-          "condition": "Once per turn when you hit with the rite-enchanted weapon",
+          "condition": "Once per turn when you deal Crimson Rite damage",
           "override": false
         },
         "consumption": {
@@ -161,7 +176,7 @@
           ],
           "custom": {
             "enabled": true,
-            "formula": "@abilities.int.mod"
+            "formula": "@scale.blood-hunter.hemocraft-die + @abilities.int.mod"
           },
           "scaling": {
             "mode": "",
@@ -172,21 +187,28 @@
       }
     },
     "enchant": {},
-    "identifier": "halo-rite"
+    "identifier": "ascendant-saint"
   },
   "flags": {},
   "effects": [
     {
-      "_id": "bhxEffHalo0000000",
-      "name": "Halo Rite",
-      "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
+      "_id": "bhxEffSaint00000",
+      "name": "Ascendant Saint",
+      "img": "icons/magic/holy/angel-wings-gray.webp",
       "type": "base",
-      "changes": [],
+      "changes": [
+        {
+          "key": "system.attributes.movement.fly",
+          "mode": 4,
+          "value": "@attributes.movement.walk",
+          "priority": 20
+        }
+      ],
       "disabled": false,
       "transfer": false,
       "duration": {
-        "seconds": null,
-        "rounds": null,
+        "seconds": 60,
+        "rounds": 10,
         "startTime": null,
         "combat": null,
         "turns": null,
@@ -200,15 +222,15 @@
       "flags": {
         "bloodhunter-extras": {
           "light": {
-            "bright": 10,
-            "dim": 20,
-            "color": "#ffe9a8",
-            "alpha": 0.4
+            "bright": 20,
+            "dim": 40,
+            "color": "#fff1c2",
+            "alpha": 0.5
           }
         }
       },
       "sort": 0,
-      "_key": "!items.effects!bhxSanHaloRite0000.bhxEffHalo0000000"
+      "_key": "!items.effects!bhxSanSaint00000.bhxEffSaint00000"
     }
   ],
   "folder": null,
@@ -223,5 +245,5 @@
     "lastModifiedBy": "bhextrasbuilder0",
     "exportSource": null
   },
-  "_key": "!items!bhxSanHaloRite0000"
+  "_key": "!items!bhxSanSaint00000"
 }

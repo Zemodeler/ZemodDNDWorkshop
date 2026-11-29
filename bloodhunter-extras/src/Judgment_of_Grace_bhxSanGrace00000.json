@@ -1,5 +1,5 @@
 {
-  "_id": "bhxSanGrace000000",
+  "_id": "bhxSanGrace00000",
   "name": "Judgment of Grace",
   "type": "feat",
   "img": "icons/magic/light/beam-rays-yellow.webp",
@@ -30,8 +30,8 @@
     "requirements": "Order of the Sanctified 11",
     "properties": [],
     "activities": {
-      "bhxGraceDmg000000": {
-        "_id": "bhxGraceDmg000000",
+      "bhxGraceDmg00000": {
+        "_id": "bhxGraceDmg00000",
         "type": "damage",
         "name": "Radiant Judgment",
         "activation": {
@@ -115,8 +115,8 @@
           ]
         }
       },
-      "bhxGraceHeal00000": {
-        "_id": "bhxGraceHeal00000",
+      "bhxGraceHeal0000": {
+        "_id": "bhxGraceHeal0000",
         "type": "heal",
         "name": "Grace Healing",
         "activation": {
@@ -210,5 +210,5 @@
     "lastModifiedBy": "bhextrasbuilder0",
     "exportSource": null
   },
-  "_key": "!items!bhxSanGrace000000"
+  "_key": "!items!bhxSanGrace00000"
 }

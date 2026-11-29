@@ -1,5 +1,5 @@
 {
-  "_id": "bhxConvincingInq0",
+  "_id": "bhxConvincingInq",
   "name": "Convincing Inquisitor",
   "type": "feat",
   "img": "modules/bloodhunter-extras/assets/icons/pointing.svg",
@@ -47,5 +47,5 @@
     "lastModifiedBy": "bhextrasbuilder0",
     "exportSource": null
   },
-  "_key": "!items!bhxConvincingInq0"
+  "_key": "!items!bhxConvincingInq"
 }

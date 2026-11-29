@@ -1,5 +1,5 @@
 {
-  "_id": "bhxVestigePatron00",
+  "_id": "bhxVestigePatron",
   "name": "Vestige Patron",
   "type": "subclass",
   "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
@@ -22,12 +22,12 @@
     "classIdentifier": "warlock",
     "advancement": [
       {
-        "_id": "bhxAdvVes3a000000",
+        "_id": "bhxAdvVes3a00000",
         "type": "ItemGrant",
         "configuration": {
           "items": [
             {
-              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxVesCompanion00",
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxVesCompanion0",
               "optional": false
             }
           ],
@@ -39,12 +39,12 @@
         "title": "Vestige Companion"
       },
       {
-        "_id": "bhxAdvVes3b000000",
+        "_id": "bhxAdvVes3b00000",
         "type": "ItemGrant",
         "configuration": {
           "items": [
             {
-              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxVesSpells00000",
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxVesSpells0000",
               "optional": false
             }
           ],
@@ -61,7 +61,7 @@
         "configuration": {
           "items": [
             {
-              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxVesPower000000",
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxVesPower00000",
               "optional": false
             }
           ],
@@ -73,12 +73,12 @@
         "title": "Vestige Power"
       },
       {
-        "_id": "bhxAdvVes10000000",
+        "_id": "bhxAdvVes1000000",
         "type": "ItemGrant",
         "configuration": {
           "items": [
             {
-              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxVesRecovery000",
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxVesRecovery00",
               "optional": false
             }
           ],
@@ -90,12 +90,12 @@
         "title": "Vestige Recovery"
       },
       {
-        "_id": "bhxAdvVes14000000",
+        "_id": "bhxAdvVes1400000",
         "type": "ItemGrant",
         "configuration": {
           "items": [
             {
-              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxVesSemblance00",
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxVesSemblance0",
               "optional": false
             }
           ],
@@ -126,5 +126,5 @@
     "lastModifiedBy": "bhextrasbuilder0",
     "exportSource": null
   },
-  "_key": "!items!bhxVestigePatron00"
+  "_key": "!items!bhxVestigePatron"
 }

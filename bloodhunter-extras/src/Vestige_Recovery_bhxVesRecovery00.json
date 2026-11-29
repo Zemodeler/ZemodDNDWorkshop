@@ -1,52 +1,67 @@
 {
-  "_id": "bhxShiftForm00000",
-  "name": "Shift Form",
+  "_id": "bhxVesRecovery00",
+  "name": "Vestige Recovery",
   "type": "feat",
-  "img": "modules/bloodhunter-extras/assets/starthorn-shift.webp",
+  "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
   "ownership": {
     "default": 0
   },
   "system": {
     "description": {
-      "value": "<p><strong>Level 3 unlock.</strong> As a bonus action, your Starthorn changes between Musket form (4 rounds, heavy hitter) and Revolver form (6 rounds, faster and lighter). Swap the equipped weapon item; any rounds still loaded are returned to your Starthorn Rounds stack.</p><p><em>Manual step: adjust the loaded counts when swapping.</em></p>",
+      "value": "<p>When your vestige would drop to 0 hit points, you can use your Reaction and expend a Pact Magic spell slot to set its hit points to its maximum instead. It then teleports to an unoccupied space you can see within 30 feet. Once per Long Rest.</p>",
       "chat": ""
     },
     "source": {
-      "custom": "Blood Hunter Extras",
+      "custom": "Homebrew / Arcana Unleashed (paraphrased)",
       "book": "",
       "page": "",
       "license": "",
       "rules": "2024"
     },
     "uses": {
-      "max": "",
+      "max": "1",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
     },
     "type": {
       "value": "class",
       "subtype": ""
     },
-    "requirements": "",
+    "requirements": "Vestige Patron 10",
     "properties": [],
     "activities": {
-      "bhxShiftAct00000": {
-        "_id": "bhxShiftAct00000",
+      "bhxVesRecAct0000": {
+        "_id": "bhxVesRecAct0000",
         "type": "utility",
-        "name": "Shift Form",
+        "name": "Vestige Recovery",
         "activation": {
-          "type": "bonus",
+          "type": "reaction",
           "value": null,
           "condition": "",
           "override": false
         },
         "consumption": {
-          "targets": [],
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
           "scaling": {
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": ""
@@ -54,7 +69,7 @@
         "duration": {
           "concentration": false,
           "value": "",
-          "units": "inst",
+          "units": "",
           "special": "",
           "override": false
         },
@@ -76,7 +91,7 @@
           },
           "affects": {
             "count": "",
-            "type": "self",
+            "type": "",
             "choice": false,
             "special": ""
           },
@@ -91,12 +106,12 @@
       }
     },
     "enchant": {},
-    "identifier": "shift-form"
+    "identifier": "vestige-recovery"
   },
   "flags": {},
   "effects": [],
   "folder": null,
-  "sort": 3,
+  "sort": 0,
   "_stats": {
     "duplicateSource": null,
     "coreVersion": "14",
@@ -107,5 +122,5 @@
     "lastModifiedBy": "bhextrasbuilder0",
     "exportSource": null
   },
-  "_key": "!items!bhxShiftForm00000"
+  "_key": "!items!bhxVesRecovery00"
 }

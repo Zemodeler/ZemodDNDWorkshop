@@ -1,14 +1,14 @@
 {
-  "_id": "bhxSanMartyr00000",
-  "name": "Sacrament of the Martyr",
+  "_id": "bhxSanBenedict00",
+  "name": "Sanguine Benediction",
   "type": "feat",
-  "img": "icons/magic/holy/praying-hands-glowing-yellow.webp",
+  "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
   "ownership": {
     "default": 0
   },
   "system": {
     "description": {
-      "value": "<p>When you take damage from a Blood Hunter or Order feature, one creature other than you within 30 feet regains hit points equal to your Intelligence modifier.</p><p>While Ascendant Saint is active, when an Order feature makes a creature other than you regain hit points, you may choose a second creature within 30 feet to regain the same amount.</p><p>Once per Long Rest, when you're reduced to 0 hit points but not killed outright, you can drop to 1 hit point instead, and up to three creatures you choose within 30 feet regain hit points equal to three Hemocraft die rolls plus your Intelligence modifier.</p>",
+      "value": "<p>When you use Blood Maledict, one creature other than you within 30 feet regains hit points equal to one roll of your Hemocraft die (@scale.blood-hunter.hemocraft-die) plus your Intelligence modifier. A creature can benefit from this once per turn.</p><p>As an action, you can take Necrotic damage equal to one Hemocraft die roll (this damage can't be reduced in any way) to touch a creature and end one disease or one of these conditions on it: Blinded, Deafened, Paralyzed, or Poisoned.</p>",
       "chat": ""
     },
     "source": {
@@ -19,30 +19,25 @@
       "rules": "2024"
     },
     "uses": {
-      "max": "1",
+      "max": "",
       "spent": 0,
-      "recovery": [
-        {
-          "period": "lr",
-          "type": "recoverAll"
-        }
-      ]
+      "recovery": []
     },
     "type": {
       "value": "class",
       "subtype": ""
     },
-    "requirements": "Order of the Sanctified 18",
+    "requirements": "Order of the Sanctified 3",
     "properties": [],
     "activities": {
-      "bhxMartyrHeal0000": {
-        "_id": "bhxMartyrHeal0000",
+      "bhxBenHeal000000": {
+        "_id": "bhxBenHeal000000",
         "type": "heal",
-        "name": "Martyr Healing",
+        "name": "Benediction Healing",
         "activation": {
           "type": "special",
           "value": null,
-          "condition": "You take damage from a Blood Hunter or Order feature",
+          "condition": "When you use Blood Maledict",
           "override": false
         },
         "consumption": {
@@ -103,7 +98,7 @@
           ],
           "custom": {
             "enabled": true,
-            "formula": "@abilities.int.mod"
+            "formula": "@scale.blood-hunter.hemocraft-die + @abilities.int.mod"
           },
           "scaling": {
             "mode": "",
@@ -112,28 +107,18 @@
           }
         }
       },
-      "bhxSanMartyrAct00": {
-        "_id": "bhxSanMartyrAct00",
-        "type": "heal",
-        "name": "Martyr's Last Stand",
+      "bhxBenTouch00000": {
+        "_id": "bhxBenTouch00000",
+        "type": "damage",
+        "name": "Cleansing Touch (your Necrotic cost)",
         "activation": {
-          "type": "special",
+          "type": "action",
           "value": null,
-          "condition": "Reduced to 0 HP but not killed: drop to 1 HP; up to three creatures within 30 feet regain this much",
+          "condition": "Take this damage, then touch a creature to end a disease or Blinded, Deafened, Paralyzed or Poisoned",
           "override": false
         },
         "consumption": {
-          "targets": [
-            {
-              "type": "itemUses",
-              "target": "",
-              "value": "1",
-              "scaling": {
-                "mode": "",
-                "formula": ""
-              }
-            }
-          ],
+          "targets": [],
           "scaling": {
             "allowed": false,
             "max": ""
@@ -152,8 +137,7 @@
         },
         "effects": [],
         "range": {
-          "units": "ft",
-          "value": "30",
+          "units": "self",
           "special": "",
           "override": false
         },
@@ -168,8 +152,8 @@
             "units": ""
           },
           "affects": {
-            "count": "1",
-            "type": "creature",
+            "count": "",
+            "type": "self",
             "choice": false,
             "special": ""
           },
@@ -181,27 +165,35 @@
           "recovery": []
         },
         "sort": 0,
-        "healing": {
-          "number": null,
-          "denomination": null,
-          "bonus": "",
-          "types": [
-            "healing"
-          ],
-          "custom": {
-            "enabled": true,
-            "formula": "(@scale.blood-hunter.hemocraft-die) + (@scale.blood-hunter.hemocraft-die) + (@scale.blood-hunter.hemocraft-die) + @abilities.int.mod"
+        "damage": {
+          "critical": {
+            "allow": false,
+            "bonus": ""
           },
-          "scaling": {
-            "mode": "",
-            "number": null,
-            "formula": ""
-          }
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "necrotic"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "@scale.blood-hunter.hemocraft-die"
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              }
+            }
+          ]
         }
       }
     },
     "enchant": {},
-    "identifier": "sacrament-of-the-martyr"
+    "identifier": "sanguine-benediction"
   },
   "flags": {},
   "effects": [],
@@ -217,5 +209,5 @@
     "lastModifiedBy": "bhextrasbuilder0",
     "exportSource": null
   },
-  "_key": "!items!bhxSanMartyr00000"
+  "_key": "!items!bhxSanBenedict00"
 }

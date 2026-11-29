@@ -1,6 +1,6 @@
 {
-  "_id": "bhxVesRecovery000",
-  "name": "Vestige Recovery",
+  "_id": "bhxVesSemblance0",
+  "name": "Semblance of Life",
   "type": "feat",
   "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
   "ownership": {
@@ -8,7 +8,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>When your vestige would drop to 0 hit points, you can use your Reaction and expend a Pact Magic spell slot to set its hit points to its maximum instead. It then teleports to an unoccupied space you can see within 30 feet. Once per Long Rest.</p>",
+      "value": "<p>While your vestige is within 90 feet, as a Magic action you can reshape it for 1 hour into a spirit: Celestial Spirit (Summon Celestial), Fiendish Spirit (Summon Fiend) or Undead Spirit (Summon Undead), with a spell level equal to half your Warlock level (rounded down, max 9). The spirit's stat block replaces the vestige's, but it keeps its personality, Divine Power, hit points and Hit Dice. It gains Temporary Hit Points equal to the spirit's hit points; the transformation ends early when they're gone. Once per Long Rest.</p>",
       "chat": ""
     },
     "source": {
@@ -32,15 +32,15 @@
       "value": "class",
       "subtype": ""
     },
-    "requirements": "Vestige Patron 10",
+    "requirements": "Vestige Patron 14",
     "properties": [],
     "activities": {
-      "bhxVesRecAct0000": {
-        "_id": "bhxVesRecAct0000",
+      "bhxVesSemAct0000": {
+        "_id": "bhxVesSemAct0000",
         "type": "utility",
-        "name": "Vestige Recovery",
+        "name": "Semblance of Life",
         "activation": {
-          "type": "reaction",
+          "type": "action",
           "value": null,
           "condition": "",
           "override": false
@@ -106,7 +106,7 @@
       }
     },
     "enchant": {},
-    "identifier": "vestige-recovery"
+    "identifier": "semblance-of-life"
   },
   "flags": {},
   "effects": [],
@@ -122,5 +122,5 @@
     "lastModifiedBy": "bhextrasbuilder0",
     "exportSource": null
   },
-  "_key": "!items!bhxVesRecovery000"
+  "_key": "!items!bhxVesSemblance0"
 }

@@ -1,5 +1,5 @@
 {
-  "_id": "bhxOrderSanctify00",
+  "_id": "bhxOrderSanctify",
   "name": "Order of the Sanctified",
   "type": "subclass",
   "img": "icons/magic/holy/angel-winged-humanoid-blue.webp",
@@ -27,7 +27,7 @@
         "configuration": {
           "items": [
             {
-              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxSanHaloRite0000",
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxSanHaloRite00",
               "optional": false
             }
           ],
@@ -44,7 +44,7 @@
         "configuration": {
           "items": [
             {
-              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxSanBenedict000",
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxSanBenedict00",
               "optional": false
             }
           ],
@@ -61,7 +61,7 @@
         "configuration": {
           "items": [
             {
-              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxSanWing0000000",
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxSanWing000000",
               "optional": false
             }
           ],
@@ -73,12 +73,12 @@
         "title": "Interceding Wing"
       },
       {
-        "_id": "bhxAdvSan11000000",
+        "_id": "bhxAdvSan1100000",
         "type": "ItemGrant",
         "configuration": {
           "items": [
             {
-              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxSanGrace000000",
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxSanGrace00000",
               "optional": false
             }
           ],
@@ -90,12 +90,12 @@
         "title": "Judgment of Grace"
       },
       {
-        "_id": "bhxAdvSan15000000",
+        "_id": "bhxAdvSan1500000",
         "type": "ItemGrant",
         "configuration": {
           "items": [
             {
-              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxSanSaint000000",
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxSanSaint00000",
               "optional": false
             }
           ],
@@ -107,12 +107,12 @@
         "title": "Ascendant Saint"
       },
       {
-        "_id": "bhxAdvSan18000000",
+        "_id": "bhxAdvSan1800000",
         "type": "ItemGrant",
         "configuration": {
           "items": [
             {
-              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxSanMartyr00000",
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxSanMartyr0000",
               "optional": false
             }
           ],
@@ -143,5 +143,5 @@
     "lastModifiedBy": "bhextrasbuilder0",
     "exportSource": null
   },
-  "_key": "!items!bhxOrderSanctify00"
+  "_key": "!items!bhxOrderSanctify"
 }

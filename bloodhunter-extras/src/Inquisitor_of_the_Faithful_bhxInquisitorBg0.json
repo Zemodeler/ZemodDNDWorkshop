@@ -1,5 +1,5 @@
 {
-  "_id": "bhxInquisitorBg00",
+  "_id": "bhxInquisitorBg0",
   "name": "Inquisitor of the Faithful",
   "type": "background",
   "img": "modules/bloodhunter-extras/assets/icons/templar-eye.svg",
@@ -56,7 +56,7 @@
         "configuration": {
           "items": [
             {
-              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxConvincingInq0",
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxConvincingInq",
               "optional": false
             }
           ],
@@ -114,5 +114,5 @@
     "lastModifiedBy": "bhextrasbuilder0",
     "exportSource": null
   },
-  "_key": "!items!bhxInquisitorBg00"
+  "_key": "!items!bhxInquisitorBg0"
 }

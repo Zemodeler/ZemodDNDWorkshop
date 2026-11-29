@@ -1,14 +1,14 @@
 {
-  "_id": "bhxSanSaint000000",
-  "name": "Ascendant Saint",
+  "_id": "bhxSanWing000000",
+  "name": "Interceding Wing",
   "type": "feat",
-  "img": "icons/magic/holy/angel-wings-gray.webp",
+  "img": "icons/magic/holy/angel-winged-humanoid-blue.webp",
   "ownership": {
     "default": 0
   },
   "system": {
     "description": {
-      "value": "<p>As a bonus action you ascend for 1 minute (once per Long Rest). For the duration:</p><ul><li>You gain a flying speed equal to your walking speed.</li><li>You shed bright light in a 20-foot radius and dim light for another 20 feet.</li><li>Once per turn when you deal Crimson Rite damage, one creature within 30 feet regains hit points equal to one Hemocraft die roll plus your Intelligence modifier.</li><li>Interceding Wing reduces damage by an additional Hemocraft die roll.</li><li>Creatures you choose within 10 feet have Advantage on saving throws against being Charmed or Frightened.</li><li>Hit points regained from your Order features above a creature's maximum become Temporary Hit Points.</li></ul>",
+      "value": "<p>As a reaction when a creature you can see within 30 feet takes damage, you reduce that damage by one Hemocraft die roll (@scale.blood-hunter.hemocraft-die) plus your Intelligence modifier, and you take Necrotic damage equal to half the amount prevented. If the damage is reduced to 0, that creature also regains hit points equal to your Intelligence modifier. Either way, the attacker has Disadvantage on its next attack roll against that creature before the start of your next turn.</p><p>You can use this a number of times equal to your Proficiency Bonus, regaining all uses on a Long Rest.</p>",
       "chat": ""
     },
     "source": {
@@ -19,7 +19,7 @@
       "rules": "2024"
     },
     "uses": {
-      "max": "1",
+      "max": "@prof",
       "spent": 0,
       "recovery": [
         {
@@ -32,17 +32,17 @@
       "value": "class",
       "subtype": ""
     },
-    "requirements": "Order of the Sanctified 15",
+    "requirements": "Order of the Sanctified 7",
     "properties": [],
     "activities": {
-      "bhxSanSaintAct00": {
-        "_id": "bhxSanSaintAct00",
+      "bhxSanWingAct000": {
+        "_id": "bhxSanWingAct000",
         "type": "utility",
-        "name": "Ascend",
+        "name": "Interceding Wing",
         "activation": {
-          "type": "bonus",
+          "type": "reaction",
           "value": null,
-          "condition": "",
+          "condition": "A creature you can see within 30 feet takes damage",
           "override": false
         },
         "consumption": {
@@ -68,18 +68,15 @@
         },
         "duration": {
           "concentration": false,
-          "value": "1",
-          "units": "minute",
+          "value": "",
+          "units": "",
           "special": "",
           "override": false
         },
-        "effects": [
-          {
-            "_id": "bhxEffSaint000000"
-          }
-        ],
+        "effects": [],
         "range": {
-          "units": "self",
+          "units": "ft",
+          "value": "30",
           "special": "",
           "override": false
         },
@@ -94,8 +91,8 @@
             "units": ""
           },
           "affects": {
-            "count": "",
-            "type": "self",
+            "count": "1",
+            "type": "creature",
             "choice": false,
             "special": ""
           },
@@ -106,16 +103,22 @@
           "spent": 0,
           "recovery": []
         },
-        "sort": 0
+        "sort": 0,
+        "roll": {
+          "prompt": false,
+          "visible": false,
+          "name": "Damage Reduction",
+          "formula": "@scale.blood-hunter.hemocraft-die + @abilities.int.mod"
+        }
       },
-      "bhxSaintHeal00000": {
-        "_id": "bhxSaintHeal00000",
+      "bhxWingHeal00000": {
+        "_id": "bhxWingHeal00000",
         "type": "heal",
-        "name": "Saint Healing",
+        "name": "Ward Healing",
         "activation": {
           "type": "special",
           "value": null,
-          "condition": "Once per turn when you deal Crimson Rite damage",
+          "condition": "If the damage is reduced to 0",
           "override": false
         },
         "consumption": {
@@ -176,7 +179,7 @@
           ],
           "custom": {
             "enabled": true,
-            "formula": "@scale.blood-hunter.hemocraft-die + @abilities.int.mod"
+            "formula": "@abilities.int.mod"
           },
           "scaling": {
             "mode": "",
@@ -187,52 +190,10 @@
       }
     },
     "enchant": {},
-    "identifier": "ascendant-saint"
+    "identifier": "interceding-wing"
   },
   "flags": {},
-  "effects": [
-    {
-      "_id": "bhxEffSaint000000",
-      "name": "Ascendant Saint",
-      "img": "icons/magic/holy/angel-wings-gray.webp",
-      "type": "base",
-      "changes": [
-        {
-          "key": "system.attributes.movement.fly",
-          "mode": 4,
-          "value": "@attributes.movement.walk",
-          "priority": 20
-        }
-      ],
-      "disabled": false,
-      "transfer": false,
-      "duration": {
-        "seconds": 60,
-        "rounds": 10,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "description": "",
-      "origin": null,
-      "tint": "#ffffff",
-      "statuses": [],
-      "flags": {
-        "bloodhunter-extras": {
-          "light": {
-            "bright": 20,
-            "dim": 40,
-            "color": "#fff1c2",
-            "alpha": 0.5
-          }
-        }
-      },
-      "sort": 0,
-      "_key": "!items.effects!bhxSanSaint000000.bhxEffSaint000000"
-    }
-  ],
+  "effects": [],
   "folder": null,
   "sort": 0,
   "_stats": {
@@ -245,5 +206,5 @@
     "lastModifiedBy": "bhextrasbuilder0",
     "exportSource": null
   },
-  "_key": "!items!bhxSanSaint000000"
+  "_key": "!items!bhxSanWing000000"
 }
