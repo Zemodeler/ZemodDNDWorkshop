@@ -2,7 +2,7 @@
   "_id": "bhxRevolver00000",
   "name": "Starthorn Revolver",
   "type": "weapon",
-  "img": "modules/bloodhunter-extras/assets/starthorn-musket.webp",
+  "img": "modules/bloodhunter-extras/assets/starthorn-revolver.webp",
   "ownership": {
     "default": 0
   },
