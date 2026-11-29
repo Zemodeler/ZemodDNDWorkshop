@@ -8,7 +8,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>A long-barrelled flintlock inlaid with blue enamel, gilded thorns and stars. Fires Starthorn Rounds.</p><p><strong>Magazine.</strong> Holds 4 rounds. Each shot uses 1 round. Reloading takes an action.</p><p><strong>Power Shot.</strong> As an action, fire every loaded round in a single devastating shot: make one ranged attack; on a hit it deals 1d12 piercing damage per round spent.</p><p><em>One-time setup:</em> open the <strong>Reload</strong> activity and set its second consumption line (Item Quantity) to your <strong>Starthorn Rounds</strong> stack. After that, Reload refills the gun and deducts exactly the rounds you spent.</p><p><em>Companion-module draft values; adjust to taste.</em></p>",
+      "value": "<p>A long-barrelled flintlock inlaid with blue enamel, gilded thorns and stars. Fires Starthorn Rounds.</p><p><strong>Magazine.</strong> Holds 4 rounds. Each shot uses 1 round. Reloading takes an action.</p><p><strong>Power Shot.</strong> As an action, fire every loaded round in a single devastating shot: make one ranged attack; on a hit it deals 1d12 piercing damage per round spent.</p><p><em>One-time setup:</em> open the <strong>Reload</strong> activity and set its second consumption line (Material) to your <strong>Starthorn Rounds</strong> stack. After that, Reload refills the gun and deducts exactly the rounds you spent.</p><p><em>Companion-module draft values; adjust to taste.</em></p>",
       "chat": ""
     },
     "source": {
@@ -298,7 +298,7 @@
               }
             },
             {
-              "type": "item",
+              "type": "material",
               "target": "",
               "value": "@item.uses.spent",
               "scaling": {

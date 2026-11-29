@@ -8,7 +8,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>The Starthorn in its revolver form (unlocked by Shift Form). Fires more often but hits a bit softer.</p><p><strong>Magazine.</strong> Holds 6 rounds. Each shot uses 1 round. Reloading takes an action.</p><p><strong>Power Shot.</strong> As an action, empty the cylinder into one attack: on a hit it deals 1d8 piercing damage per round spent.</p><p><em>One-time setup:</em> open the <strong>Reload</strong> activity and set its second consumption line (Item Quantity) to your <strong>Starthorn Rounds</strong> stack. After that, Reload refills the gun and deducts exactly the rounds you spent.</p><p><em>Companion-module draft values; adjust to taste.</em></p>",
+      "value": "<p>The Starthorn in its revolver form (unlocked by Shift Form). Fires more often but hits a bit softer.</p><p><strong>Magazine.</strong> Holds 6 rounds. Each shot uses 1 round. Reloading takes an action.</p><p><strong>Power Shot.</strong> As an action, empty the cylinder into one attack: on a hit it deals 1d8 piercing damage per round spent.</p><p><em>One-time setup:</em> open the <strong>Reload</strong> activity and set its second consumption line (Material) to your <strong>Starthorn Rounds</strong> stack. After that, Reload refills the gun and deducts exactly the rounds you spent.</p><p><em>Companion-module draft values; adjust to taste.</em></p>",
       "chat": ""
     },
     "source": {
@@ -298,7 +298,7 @@
               }
             },
             {
-              "type": "item",
+              "type": "material",
               "target": "",
               "value": "@item.uses.spent",
               "scaling": {
