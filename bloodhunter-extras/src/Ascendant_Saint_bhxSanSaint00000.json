@@ -2,7 +2,7 @@
   "_id": "bhxSanSaint00000",
   "name": "Ascendant Saint",
   "type": "feat",
-  "img": "icons/magic/holy/angel-wings-gray.webp",
+  "img": "modules/bloodhunter-extras/assets/icons/ascendant-saint.svg",
   "ownership": {
     "default": 0
   },
@@ -194,7 +194,7 @@
     {
       "_id": "bhxEffSaint00000",
       "name": "Ascendant Saint",
-      "img": "icons/magic/holy/angel-wings-gray.webp",
+      "img": "modules/bloodhunter-extras/assets/icons/ascendant-saint.svg",
       "type": "base",
       "changes": [
         {

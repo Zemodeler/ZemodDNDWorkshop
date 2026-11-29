@@ -2,7 +2,7 @@
   "_id": "bhxSanHaloRite00",
   "name": "Halo Rite",
   "type": "feat",
-  "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
+  "img": "modules/bloodhunter-extras/assets/icons/halo-rite.svg",
   "ownership": {
     "default": 0
   },
@@ -179,7 +179,7 @@
     {
       "_id": "bhxEffHalo000000",
       "name": "Halo Rite",
-      "img": "icons/magic/holy/yin-yang-balance-symbol.webp",
+      "img": "modules/bloodhunter-extras/assets/icons/halo-rite.svg",
       "type": "base",
       "changes": [],
       "disabled": false,

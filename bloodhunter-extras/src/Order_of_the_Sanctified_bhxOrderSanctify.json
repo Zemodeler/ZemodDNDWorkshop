@@ -2,7 +2,7 @@
   "_id": "bhxOrderSanctify",
   "name": "Order of the Sanctified",
   "type": "subclass",
-  "img": "icons/magic/holy/angel-winged-humanoid-blue.webp",
+  "img": "modules/bloodhunter-extras/assets/icons/order-sanctified.svg",
   "ownership": {
     "default": 0
   },

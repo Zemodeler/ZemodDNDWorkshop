@@ -2,7 +2,7 @@
   "_id": "bhxSanGrace00000",
   "name": "Judgment of Grace",
   "type": "feat",
-  "img": "icons/magic/light/beam-rays-yellow.webp",
+  "img": "modules/bloodhunter-extras/assets/icons/judgment-of-grace.svg",
   "ownership": {
     "default": 0
   },

@@ -2,7 +2,7 @@
   "_id": "bhxVesRecovery00",
   "name": "Vestige Recovery",
   "type": "feat",
-  "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
+  "img": "modules/bloodhunter-extras/assets/icons/vestige-recovery.svg",
   "ownership": {
     "default": 0
   },

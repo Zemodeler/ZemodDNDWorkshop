@@ -2,7 +2,7 @@
   "_id": "bhxSanWing000000",
   "name": "Interceding Wing",
   "type": "feat",
-  "img": "icons/magic/holy/angel-winged-humanoid-blue.webp",
+  "img": "modules/bloodhunter-extras/assets/icons/interceding-wing.svg",
   "ownership": {
     "default": 0
   },

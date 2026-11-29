@@ -2,7 +2,7 @@
   "id": "bloodhunter-extras",
   "title": "Zemod's Workshop",
   "description": "Zemod's Workshop: Blood Hunter companions (Starthorn guns, Order of the Sanctified), Vestige Patron warlock subclass, and the Inquisitor of the Faithful background and Convincing Inquisitor feat.",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "authors": [
     {
       "name": "Homebrew"
@@ -40,8 +40,8 @@
     }
   ],
   "url": "https://github.com/Zemodeler/ZemodDNDWorkshop",
-  "manifest": "https://github.com/Zemodeler/ZemodDNDWorkshop/releases/download/bloodhunter-extras-v0.3.1/module.json",
-  "download": "https://github.com/Zemodeler/ZemodDNDWorkshop/releases/download/bloodhunter-extras-v0.3.1/module.zip",
+  "manifest": "https://github.com/Zemodeler/ZemodDNDWorkshop/releases/download/bloodhunter-extras-v0.3.2/module.json",
+  "download": "https://github.com/Zemodeler/ZemodDNDWorkshop/releases/download/bloodhunter-extras-v0.3.2/module.zip",
   "esmodules": [
     "scripts/zemod-workshop.mjs"
   ]

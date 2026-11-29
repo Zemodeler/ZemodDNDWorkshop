@@ -2,7 +2,7 @@
   "_id": "bhxVesSpells0000",
   "name": "Vestige Spells",
   "type": "feat",
-  "img": "icons/magic/symbols/runes-star-pentagon-blue.webp",
+  "img": "modules/bloodhunter-extras/assets/icons/vestige-spells.svg",
   "ownership": {
     "default": 0
   },

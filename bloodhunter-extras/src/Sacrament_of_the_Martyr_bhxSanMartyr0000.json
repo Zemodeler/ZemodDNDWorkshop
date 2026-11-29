@@ -2,7 +2,7 @@
   "_id": "bhxSanMartyr0000",
   "name": "Sacrament of the Martyr",
   "type": "feat",
-  "img": "icons/magic/holy/praying-hands-glowing-yellow.webp",
+  "img": "modules/bloodhunter-extras/assets/icons/sacrament-martyr.svg",
   "ownership": {
     "default": 0
   },
