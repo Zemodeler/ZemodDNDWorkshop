@@ -18,3 +18,6 @@ Build: `npm install && npm run build` (packs the JSON in `src/` into `packs/extr
 - Background icon: "Square fantasy RPG item icon, 512x512, painterly with bold ink outlines on a plain light-grey background: a stern witch-hunter's sealed scroll and silver holy symbol crossed over a chained lantern, muted blue and antique gold palette."
 - Feat icon: "Square fantasy RPG ability icon, 512x512, same style: a hooded inquisitor's raised finger pointing accusingly with a faint golden halo of light, muted blue and antique gold palette, plain light-grey background."
 - Ammo icon: "Square fantasy RPG item icon, 512x512, same style: six ornate brass rifle cartridges with blue enamel bands and gold lightning-shaped engraving, plain light-grey background."
+
+## Credits
+Icons from [game-icons.net](https://game-icons.net) by Lorc and Delapouite, licensed [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Gun art is the user's own commissioned concept art.

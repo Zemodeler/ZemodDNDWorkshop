@@ -2,7 +2,7 @@
   "_id": "bhxConvincingInq0",
   "name": "Convincing Inquisitor",
   "type": "feat",
-  "img": "icons/svg/book.svg",
+  "img": "modules/bloodhunter-extras/assets/icons/pointing.svg",
   "ownership": {
     "default": 0
   },

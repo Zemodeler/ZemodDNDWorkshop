@@ -1,0 +1,51 @@
+{
+  "_id": "bhxVesSpells00000",
+  "name": "Vestige Spells",
+  "type": "feat",
+  "img": "modules/bloodhunter-extras/assets/icons/divided-spiral.svg",
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>Choose one Cleric domain: Life, Light, Trickery or War. That domain's Domain Spells become Warlock spells for you, and at the Warlock levels matching the domain's Cleric levels you always have them prepared. (War example: Guiding Bolt, Magic Weapon, Shield of Faith and Spiritual Weapon at level 3.) Add the spells to your sheet by hand.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Homebrew / Arcana Unleashed (paraphrased)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Vestige Patron 3",
+    "properties": [],
+    "activities": {},
+    "enchant": {},
+    "identifier": "vestige-spells"
+  },
+  "flags": {},
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": "bhextrasbuilder0",
+    "exportSource": null
+  },
+  "_key": "!items!bhxVesSpells00000"
+}

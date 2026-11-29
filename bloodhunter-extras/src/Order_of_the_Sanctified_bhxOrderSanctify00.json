@@ -1,0 +1,147 @@
+{
+  "_id": "bhxOrderSanctify00",
+  "name": "Order of the Sanctified",
+  "type": "subclass",
+  "img": "modules/bloodhunter-extras/assets/icons/angel-wings.svg",
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>Hunters of this Order bind their Hemocraft to radiant purpose rather than darkness. Some are chosen by celestial powers through visions, glowing sigils and wings of spectral fire; others ascend through discipline. Their creed: flesh is a vessel, blood a covenant, suffering a shield for the light.</p><p><em>Homebrew by Socks_Maniac; mechanics paraphrased.</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Homebrew / Arcana Unleashed (paraphrased)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024"
+    },
+    "identifier": "order-of-the-sanctified",
+    "classIdentifier": "blood-hunter",
+    "advancement": [
+      {
+        "_id": "bhxAdvSan3a00000",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxSanHaloRite0000",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Halo Rite"
+      },
+      {
+        "_id": "bhxAdvSan3b00000",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxSanBenedict000",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Sanguine Benediction"
+      },
+      {
+        "_id": "bhxAdvSan7000000",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxSanWing0000000",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 7,
+        "title": "Interceding Wing"
+      },
+      {
+        "_id": "bhxAdvSan11000000",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxSanGrace000000",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 11,
+        "title": "Judgment of Grace"
+      },
+      {
+        "_id": "bhxAdvSan15000000",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxSanSaint000000",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 15,
+        "title": "Ascendant Saint"
+      },
+      {
+        "_id": "bhxAdvSan18000000",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxSanMartyr00000",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 18,
+        "title": "Sacrament of the Martyr"
+      }
+    ],
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    }
+  },
+  "flags": {},
+  "effects": [],
+  "folder": null,
+  "sort": 7,
+  "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": "bhextrasbuilder0",
+    "exportSource": null
+  },
+  "_key": "!items!bhxOrderSanctify00"
+}

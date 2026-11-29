@@ -1,0 +1,126 @@
+{
+  "_id": "bhxSanSaint000000",
+  "name": "Ascendant Saint",
+  "type": "feat",
+  "img": "modules/bloodhunter-extras/assets/icons/holy-symbol.svg",
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>As a bonus action you ascend for 1 minute (once per Long Rest). For the duration:</p><ul><li>You gain a flying speed equal to your walking speed.</li><li>You shed bright light in a 20-foot radius and dim light for another 20 feet.</li><li>Once per turn when you deal Crimson Rite damage, one creature within 30 feet regains hit points equal to one Hemocraft die roll plus your Intelligence modifier.</li><li>Interceding Wing reduces damage by an additional Hemocraft die roll.</li><li>Creatures you choose within 10 feet have Advantage on saving throws against being Charmed or Frightened.</li><li>Hit points regained from your Order features above a creature's maximum become Temporary Hit Points.</li></ul>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Homebrew / Arcana Unleashed (paraphrased)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024"
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Order of the Sanctified 15",
+    "properties": [],
+    "activities": {
+      "bhxSanSaintAct00": {
+        "_id": "bhxSanSaintAct00",
+        "type": "utility",
+        "name": "Ascend",
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "",
+          "special": "",
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": ""
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "sort": 0
+      }
+    },
+    "enchant": {},
+    "identifier": "ascendant-saint"
+  },
+  "flags": {},
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": "bhextrasbuilder0",
+    "exportSource": null
+  },
+  "_key": "!items!bhxSanSaint000000"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "bhxVesCompanion00",
+  "name": "Vestige Companion",
+  "type": "feat",
+  "img": "modules/bloodhunter-extras/assets/icons/ghost-ally.svg",
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>You gain a vestige: a remnant of a dying god's power that serves you. When you gain this feature choose whether it is Celestial, Fiend, or Undead, and design its appearance. It is Friendly to you and your allies, obeys your commands, and vanishes if you die. It acts on your turn and can move and use its Reaction on its own. Its only action is Dodge unless you spend a Bonus Action to command another action, or give up one of your Attack action attacks to have it use Vestige's Strike. If you're Incapacitated it acts freely.</p><p>At 0 hit points it disappears; a 1-minute ceremony brings it back at full hit points within 5 feet of you. As a Magic action you can send it to a pocket dimension, and as a Magic action bring it back within 30 feet. After each Long Rest you can re-summon it in a new form within 5 feet of you.</p><p><strong>Stat block</strong> (Small Celestial, Fiend or Undead, Neutral): AC 13 + your Charisma modifier; Initiative +2; HP 4 + 4 x your Warlock level (d6 Hit Dice, one per Warlock level); Speed 5 ft., hover 30 ft.; STR 1, DEX 14, CON 10, INT 15, WIS 15, CHA 16; Resistance: Fire (Fiend), Necrotic (Undead) or Radiant (Celestial); Immune to Charmed, Frightened, Prone; Passive Perception 12; speaks your languages.</p><p><strong>Pact Bond.</strong> Add your Proficiency Bonus to its ability checks and saving throws.</p><p><strong>Vestige's Strike.</strong> Melee (reach 5 ft.) or ranged (range 60 ft.) attack using your spell attack modifier; 1d6 + 3 + your Charisma modifier damage of its type (Fire, Necrotic or Radiant).</p><p><strong>Divine Power (Bonus Action, 1/day).</strong> Cursed Invocation (Undead): a creature within 30 ft. of the vestige is cursed for 1 minute and has Disadvantage on attacks against you and the vestige. Fiendish Swap (Fiend): you and the vestige, if within 60 ft., teleport and swap places. Healing Touch (Celestial): it touches a creature, which regains 2d8 + your Charisma modifier hit points and ends Blinded, Deafened or Poisoned.</p><p><em>Arcana Unleashed; paraphrased. Build the companion as an NPC actor.</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Homebrew / Arcana Unleashed (paraphrased)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Vestige Patron 3",
+    "properties": [],
+    "activities": {},
+    "enchant": {},
+    "identifier": "vestige-companion"
+  },
+  "flags": {},
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": "bhextrasbuilder0",
+    "exportSource": null
+  },
+  "_key": "!items!bhxVesCompanion00"
+}

@@ -2,7 +2,7 @@
   "_id": "bhxArmorAgathys0",
   "name": "Armor of Agathys",
   "type": "spell",
-  "img": "icons/magic/water/barrier-ice-crystal-wall-jagged-blue.webp",
+  "img": "modules/bloodhunter-extras/assets/icons/ice-shield.svg",
   "ownership": {
     "default": 0
   },

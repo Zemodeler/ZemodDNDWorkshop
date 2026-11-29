@@ -1,0 +1,111 @@
+{
+  "_id": "bhxSanBenedict000",
+  "name": "Sanguine Benediction",
+  "type": "feat",
+  "img": "modules/bloodhunter-extras/assets/icons/healing.svg",
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>When you use Blood Maledict, one creature other than you within 30 feet regains hit points equal to one roll of your Hemocraft die (@scale.blood-hunter.hemocraft-die) plus your Intelligence modifier. A creature can benefit from this once per turn.</p><p>As an action, you can take Necrotic damage equal to one Hemocraft die roll (this damage can't be reduced in any way) to touch a creature and end one disease or one of these conditions on it: Blinded, Deafened, Paralyzed, or Poisoned.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Homebrew / Arcana Unleashed (paraphrased)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Order of the Sanctified 3",
+    "properties": [],
+    "activities": {
+      "bhxSanBenAct0000": {
+        "_id": "bhxSanBenAct0000",
+        "type": "utility",
+        "name": "Cleansing Touch",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "",
+          "special": "",
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "units": "touch",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": ""
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "sort": 0
+      }
+    },
+    "enchant": {},
+    "identifier": "sanguine-benediction"
+  },
+  "flags": {},
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": "bhextrasbuilder0",
+    "exportSource": null
+  },
+  "_key": "!items!bhxSanBenedict000"
+}

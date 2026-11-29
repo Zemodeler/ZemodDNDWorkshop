@@ -1,0 +1,51 @@
+{
+  "_id": "bhxVesPower000000",
+  "name": "Vestige Power",
+  "type": "feat",
+  "img": "modules/bloodhunter-extras/assets/icons/haunting.svg",
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>Divine Power also refreshes on a Short or Long Rest and whenever you use Magical Cunning. While you're within 30 feet of your vestige, you have Resistance to the same damage types it does.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Homebrew / Arcana Unleashed (paraphrased)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Vestige Patron 6",
+    "properties": [],
+    "activities": {},
+    "enchant": {},
+    "identifier": "vestige-power"
+  },
+  "flags": {},
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": "bhextrasbuilder0",
+    "exportSource": null
+  },
+  "_key": "!items!bhxVesPower000000"
+}

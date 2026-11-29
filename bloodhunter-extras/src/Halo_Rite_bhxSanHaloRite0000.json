@@ -1,0 +1,51 @@
+{
+  "_id": "bhxSanHaloRite0000",
+  "name": "Halo Rite",
+  "type": "feat",
+  "img": "modules/bloodhunter-extras/assets/icons/spiked-halo.svg",
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>When you activate a Crimson Rite you can make its damage Radiant (the rite's usual damage type if it is already Radiant). While the rite lasts your weapon sheds bright light in a 10-foot radius and dim light for another 10 feet, your veins and scars glow, and you have Advantage on Charisma (Persuasion) checks against Celestials and against clerics and paladins of good deities who can see the glow.</p><p>While a rite is active on your weapon, once per turn when you hit with it, one creature other than you within 30 feet regains hit points equal to your Intelligence modifier (@abilities.int.mod).</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Homebrew / Arcana Unleashed (paraphrased)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Order of the Sanctified 3",
+    "properties": [],
+    "activities": {},
+    "enchant": {},
+    "identifier": "halo-rite"
+  },
+  "flags": {},
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": "bhextrasbuilder0",
+    "exportSource": null
+  },
+  "_key": "!items!bhxSanHaloRite0000"
+}

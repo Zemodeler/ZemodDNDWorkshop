@@ -1,0 +1,130 @@
+{
+  "_id": "bhxVestigePatron00",
+  "name": "Vestige Patron",
+  "type": "subclass",
+  "img": "modules/bloodhunter-extras/assets/icons/spectre.svg",
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>Wield the remnants of a dying god's power. Your pact draws on a forgotten god, a vestige, that wants its power back and is willing to share some of it.</p><p><em>Arcana Unleashed; mechanics paraphrased.</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Homebrew / Arcana Unleashed (paraphrased)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024"
+    },
+    "identifier": "vestige-patron",
+    "classIdentifier": "warlock",
+    "advancement": [
+      {
+        "_id": "bhxAdvVes3a000000",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxVesCompanion00",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Vestige Companion"
+      },
+      {
+        "_id": "bhxAdvVes3b000000",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxVesSpells00000",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 3,
+        "title": "Vestige Spells"
+      },
+      {
+        "_id": "bhxAdvVes6000000",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxVesPower000000",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 6,
+        "title": "Vestige Power"
+      },
+      {
+        "_id": "bhxAdvVes10000000",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxVesRecovery000",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 10,
+        "title": "Vestige Recovery"
+      },
+      {
+        "_id": "bhxAdvVes14000000",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxVesSemblance00",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 14,
+        "title": "Semblance of Life"
+      }
+    ],
+    "spellcasting": {
+      "progression": "none",
+      "ability": ""
+    }
+  },
+  "flags": {},
+  "effects": [],
+  "folder": null,
+  "sort": 8,
+  "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": "bhextrasbuilder0",
+    "exportSource": null
+  },
+  "_key": "!items!bhxVestigePatron00"
+}

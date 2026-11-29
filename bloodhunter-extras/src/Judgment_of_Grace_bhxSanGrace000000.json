@@ -1,0 +1,51 @@
+{
+  "_id": "bhxSanGrace000000",
+  "name": "Judgment of Grace",
+  "type": "feat",
+  "img": "modules/bloodhunter-extras/assets/icons/sun-radiations.svg",
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>When a creature affected by one of your Blood Curses deals damage to a creature other than you, the cursed creature takes Radiant damage equal to one Hemocraft die roll (@scale.blood-hunter.hemocraft-die). You may also have the damaged creature regain hit points equal to your Intelligence modifier.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Homebrew / Arcana Unleashed (paraphrased)",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Order of the Sanctified 11",
+    "properties": [],
+    "activities": {},
+    "enchant": {},
+    "identifier": "judgment-of-grace"
+  },
+  "flags": {},
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": "bhextrasbuilder0",
+    "exportSource": null
+  },
+  "_key": "!items!bhxSanGrace000000"
+}

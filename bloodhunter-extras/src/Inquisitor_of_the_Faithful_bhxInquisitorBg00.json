@@ -2,7 +2,7 @@
   "_id": "bhxInquisitorBg00",
   "name": "Inquisitor of the Faithful",
   "type": "background",
-  "img": "icons/svg/book.svg",
+  "img": "modules/bloodhunter-extras/assets/icons/templar-eye.svg",
   "ownership": {
     "default": 0
   },
