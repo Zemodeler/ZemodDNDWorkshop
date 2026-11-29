@@ -2,7 +2,7 @@
   "_id": "bhxStarthornRnds0",
   "name": "Starthorn Rounds",
   "type": "consumable",
-  "img": "modules/bloodhunter-extras/assets/starthorn-musket.webp",
+  "img": "modules/bloodhunter-extras/assets/starthorn-rounds.webp",
   "ownership": {
     "default": 0
   },
