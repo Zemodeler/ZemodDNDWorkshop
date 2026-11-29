@@ -2,7 +2,7 @@
   "_id": "bhxSanBenedict000",
   "name": "Sanguine Benediction",
   "type": "feat",
-  "img": "modules/bloodhunter-extras/assets/icons/healing.svg",
+  "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
   "ownership": {
     "default": 0
   },
@@ -30,14 +30,14 @@
     "requirements": "Order of the Sanctified 3",
     "properties": [],
     "activities": {
-      "bhxSanBenAct0000": {
-        "_id": "bhxSanBenAct0000",
-        "type": "utility",
-        "name": "Cleansing Touch",
+      "bhxBenHeal000000": {
+        "_id": "bhxBenHeal000000",
+        "type": "heal",
+        "name": "Benediction Healing",
         "activation": {
-          "type": "action",
+          "type": "special",
           "value": null,
-          "condition": "",
+          "condition": "When you use Blood Maledict",
           "override": false
         },
         "consumption": {
@@ -60,7 +60,84 @@
         },
         "effects": [],
         "range": {
-          "units": "touch",
+          "units": "ft",
+          "value": "30",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": ""
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "sort": 0,
+        "healing": {
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "@scale.blood-hunter.hemocraft-die + @abilities.int.mod"
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          }
+        }
+      },
+      "bhxBenTouch000000": {
+        "_id": "bhxBenTouch000000",
+        "type": "damage",
+        "name": "Cleansing Touch (your Necrotic cost)",
+        "activation": {
+          "type": "action",
+          "value": null,
+          "condition": "Take this damage, then touch a creature to end a disease or Blinded, Deafened, Paralyzed or Poisoned",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "",
+          "special": "",
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "units": "self",
           "special": "",
           "override": false
         },
@@ -76,7 +153,7 @@
           },
           "affects": {
             "count": "",
-            "type": "",
+            "type": "self",
             "choice": false,
             "special": ""
           },
@@ -87,7 +164,32 @@
           "spent": 0,
           "recovery": []
         },
-        "sort": 0
+        "sort": 0,
+        "damage": {
+          "critical": {
+            "allow": false,
+            "bonus": ""
+          },
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "necrotic"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "@scale.blood-hunter.hemocraft-die"
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              }
+            }
+          ]
+        }
       }
     },
     "enchant": {},

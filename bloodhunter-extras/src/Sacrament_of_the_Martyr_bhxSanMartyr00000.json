@@ -2,7 +2,7 @@
   "_id": "bhxSanMartyr00000",
   "name": "Sacrament of the Martyr",
   "type": "feat",
-  "img": "modules/bloodhunter-extras/assets/icons/bleeding-heart.svg",
+  "img": "icons/magic/holy/praying-hands-glowing-yellow.webp",
   "ownership": {
     "default": 0
   },
@@ -35,14 +35,91 @@
     "requirements": "Order of the Sanctified 18",
     "properties": [],
     "activities": {
+      "bhxMartyrHeal0000": {
+        "_id": "bhxMartyrHeal0000",
+        "type": "heal",
+        "name": "Martyr Healing",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "condition": "You take damage from a Blood Hunter or Order feature",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "",
+          "special": "",
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": ""
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "sort": 0,
+        "healing": {
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "@abilities.int.mod"
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          }
+        }
+      },
       "bhxSanMartyrAct00": {
         "_id": "bhxSanMartyrAct00",
-        "type": "utility",
+        "type": "heal",
         "name": "Martyr's Last Stand",
         "activation": {
           "type": "special",
           "value": null,
-          "condition": "",
+          "condition": "Reduced to 0 HP but not killed: drop to 1 HP; up to three creatures within 30 feet regain this much",
           "override": false
         },
         "consumption": {
@@ -75,7 +152,8 @@
         },
         "effects": [],
         "range": {
-          "units": "self",
+          "units": "ft",
+          "value": "30",
           "special": "",
           "override": false
         },
@@ -90,8 +168,8 @@
             "units": ""
           },
           "affects": {
-            "count": "",
-            "type": "",
+            "count": "1",
+            "type": "creature",
             "choice": false,
             "special": ""
           },
@@ -102,7 +180,24 @@
           "spent": 0,
           "recovery": []
         },
-        "sort": 0
+        "sort": 0,
+        "healing": {
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "(@scale.blood-hunter.hemocraft-die) + (@scale.blood-hunter.hemocraft-die) + (@scale.blood-hunter.hemocraft-die) + @abilities.int.mod"
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          }
+        }
       }
     },
     "enchant": {},

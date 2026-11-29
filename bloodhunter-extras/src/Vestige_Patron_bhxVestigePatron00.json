@@ -2,7 +2,7 @@
   "_id": "bhxVestigePatron00",
   "name": "Vestige Patron",
   "type": "subclass",
-  "img": "modules/bloodhunter-extras/assets/icons/spectre.svg",
+  "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
   "ownership": {
     "default": 0
   },

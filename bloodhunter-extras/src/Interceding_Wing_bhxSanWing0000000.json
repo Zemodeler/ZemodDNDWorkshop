@@ -2,7 +2,7 @@
   "_id": "bhxSanWing0000000",
   "name": "Interceding Wing",
   "type": "feat",
-  "img": "modules/bloodhunter-extras/assets/icons/winged-shield.svg",
+  "img": "icons/magic/holy/angel-winged-humanoid-blue.webp",
   "ownership": {
     "default": 0
   },
@@ -42,7 +42,7 @@
         "activation": {
           "type": "reaction",
           "value": null,
-          "condition": "",
+          "condition": "A creature you can see within 30 feet takes damage",
           "override": false
         },
         "consumption": {
@@ -75,7 +75,8 @@
         },
         "effects": [],
         "range": {
-          "units": "self",
+          "units": "ft",
+          "value": "30",
           "special": "",
           "override": false
         },
@@ -90,8 +91,8 @@
             "units": ""
           },
           "affects": {
-            "count": "",
-            "type": "",
+            "count": "1",
+            "type": "creature",
             "choice": false,
             "special": ""
           },
@@ -102,7 +103,90 @@
           "spent": 0,
           "recovery": []
         },
-        "sort": 0
+        "sort": 0,
+        "roll": {
+          "prompt": false,
+          "visible": false,
+          "name": "Damage Reduction",
+          "formula": "@scale.blood-hunter.hemocraft-die + @abilities.int.mod"
+        }
+      },
+      "bhxWingHeal00000": {
+        "_id": "bhxWingHeal00000",
+        "type": "heal",
+        "name": "Ward Healing",
+        "activation": {
+          "type": "special",
+          "value": null,
+          "condition": "If the damage is reduced to 0",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "",
+          "special": "",
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": ""
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "sort": 0,
+        "healing": {
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "@abilities.int.mod"
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          }
+        }
       }
     },
     "enchant": {},

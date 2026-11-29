@@ -1,8 +1,8 @@
 {
   "id": "bloodhunter-extras",
-  "title": "Blood Hunter Extras",
-  "description": "Companion to Blood Hunter (2024): the Starthorn musket/revolver with ammo tracking, plus the Inquisitor of the Faithful background and Convincing Inquisitor feat (placeholders).",
-  "version": "0.2.0",
+  "title": "Zemod's Workshop",
+  "description": "Zemod's Workshop: Blood Hunter companions (Starthorn guns, Order of the Sanctified), Vestige Patron warlock subclass, and the Inquisitor of the Faithful background and Convincing Inquisitor feat.",
+  "version": "0.3.0",
   "authors": [
     {
       "name": "Homebrew"
@@ -33,13 +33,16 @@
   "packs": [
     {
       "name": "extras",
-      "label": "Blood Hunter Extras",
+      "label": "Zemod's Workshop",
       "path": "packs/extras",
       "type": "Item",
       "system": "dnd5e"
     }
   ],
   "url": "https://github.com/Zemodeler/ZemodDNDWorkshop",
-  "manifest": "https://github.com/Zemodeler/ZemodDNDWorkshop/releases/download/bloodhunter-extras-v0.2.0/module.json",
-  "download": "https://github.com/Zemodeler/ZemodDNDWorkshop/releases/download/bloodhunter-extras-v0.2.0/module.zip"
+  "manifest": "https://github.com/Zemodeler/ZemodDNDWorkshop/releases/download/bloodhunter-extras-v0.3.0/module.json",
+  "download": "https://github.com/Zemodeler/ZemodDNDWorkshop/releases/download/bloodhunter-extras-v0.3.0/module.zip",
+  "esmodules": [
+    "scripts/zemod-workshop.mjs"
+  ]
 }
