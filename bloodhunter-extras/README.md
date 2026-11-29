@@ -7,6 +7,7 @@ Compendium **Blood Hunter Extras** contains:
 - **Starthorn Revolver** – 6 rounds, 1d8, Power Shot (1d8 per round), Reload (action).
 - **Shift Form** – bonus action swap between the two forms (level 3 unlock).
 - **Starthorn Rounds** – ammo stack (100).
+- **Armor of Agathys** (1st-level spell, 2024 PHB), paraphrased description, temp HP and Cold retaliation activities.
 - **Inquisitor of the Faithful** (background, ability/skill/tool/feat advancements) and **Convincing Inquisitor** (origin feat): mechanics only. Paste the description text from your own Grim Hollow: Player's Guide copy.
 
 One-time setup per character: in each gun's Reload activity, set the 2nd consumption line to the Starthorn Rounds stack.
