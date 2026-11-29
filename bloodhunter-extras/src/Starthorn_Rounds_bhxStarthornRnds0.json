@@ -1,0 +1,80 @@
+{
+  "_id": "bhxStarthornRnds0",
+  "name": "Starthorn Rounds",
+  "type": "consumable",
+  "img": "modules/bloodhunter-extras/assets/starthorn-musket.webp",
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p>Blue-and-gold cartridges for the Starthorn. Ammunition is finite: restock it as the story allows.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "Blood Hunter Extras",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024"
+    },
+    "quantity": 100,
+    "weight": {
+      "value": 0.1,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "rarity": "",
+    "identified": true,
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": [],
+      "autoDestroy": false
+    },
+    "type": {
+      "value": "ammo",
+      "subtype": ""
+    },
+    "properties": [],
+    "magicalBonus": null,
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": null,
+        "bonus": "",
+        "types": [],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        }
+      },
+      "replace": false
+    },
+    "activities": {},
+    "identifier": "starthorn-rounds"
+  },
+  "flags": {},
+  "effects": [],
+  "folder": null,
+  "sort": 2,
+  "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": "bhextrasbuilder0",
+    "exportSource": null
+  },
+  "_key": "!items!bhxStarthornRnds0"
+}

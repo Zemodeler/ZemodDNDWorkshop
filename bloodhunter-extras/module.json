@@ -1,0 +1,45 @@
+{
+  "id": "bloodhunter-extras",
+  "title": "Blood Hunter Extras",
+  "description": "Companion to Blood Hunter (2024): the Starthorn musket/revolver with ammo tracking, plus the Inquisitor of the Faithful background and Convincing Inquisitor feat (placeholders).",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Homebrew"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13.347",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "5.0.0",
+          "verified": "5.3.3"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "blood-hunter-2024",
+        "type": "module"
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "extras",
+      "label": "Blood Hunter Extras",
+      "path": "packs/extras",
+      "type": "Item",
+      "system": "dnd5e"
+    }
+  ],
+  "url": "https://github.com/Zemodeler/ZemodDNDWorkshop",
+  "manifest": "https://github.com/Zemodeler/ZemodDNDWorkshop/releases/download/bloodhunter-extras-v0.1.0/module.json",
+  "download": "https://github.com/Zemodeler/ZemodDNDWorkshop/releases/download/bloodhunter-extras-v0.1.0/module.zip"
+}

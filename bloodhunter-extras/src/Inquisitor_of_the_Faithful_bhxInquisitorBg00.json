@@ -1,0 +1,118 @@
+{
+  "_id": "bhxInquisitorBg00",
+  "name": "Inquisitor of the Faithful",
+  "type": "background",
+  "img": "icons/svg/book.svg",
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p><strong>Paste the text from your own copy of the Grim Hollow: Player's Guide (2024), p.111.</strong> The book text is not included in this public module.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Grim Hollow: Player's Guide",
+      "page": "111",
+      "license": "",
+      "rules": "2024"
+    },
+    "identifier": "inquisitor-of-the-faithful",
+    "wealth": "",
+    "startingEquipment": [],
+    "activities": {},
+    "advancement": [
+      {
+        "_id": "bhxAdvAsi0000000",
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "cap": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [
+            "dex",
+            "con",
+            "int"
+          ],
+          "points": 3
+        },
+        "value": {
+          "type": "asi"
+        },
+        "level": 0,
+        "title": "",
+        "hint": ""
+      },
+      {
+        "_id": "bhxAdvFeat000000",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.bloodhunter-extras.extras.Item.bhxConvincingInq0",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "level": 0,
+        "title": "Origin Feat"
+      },
+      {
+        "_id": "bhxAdvSkill00000",
+        "type": "Trait",
+        "configuration": {
+          "grants": [
+            "skills:itm",
+            "skills:rel"
+          ],
+          "choices": [],
+          "allowReplacements": false,
+          "mode": "default"
+        },
+        "value": {},
+        "level": 0,
+        "title": "Skill Proficiencies"
+      },
+      {
+        "_id": "bhxAdvTool000000",
+        "type": "Trait",
+        "configuration": {
+          "grants": [
+            "tool:nav"
+          ],
+          "choices": [],
+          "allowReplacements": false,
+          "mode": "default"
+        },
+        "value": {},
+        "level": 0,
+        "title": "Tool Proficiency"
+      }
+    ]
+  },
+  "flags": {},
+  "effects": [],
+  "folder": null,
+  "sort": 4,
+  "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": "bhextrasbuilder0",
+    "exportSource": null
+  },
+  "_key": "!items!bhxInquisitorBg00"
+}

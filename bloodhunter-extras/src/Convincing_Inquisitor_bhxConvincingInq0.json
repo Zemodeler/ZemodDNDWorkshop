@@ -1,0 +1,51 @@
+{
+  "_id": "bhxConvincingInq0",
+  "name": "Convincing Inquisitor",
+  "type": "feat",
+  "img": "icons/svg/book.svg",
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "description": {
+      "value": "<p><strong>Paste the text from your own copy of the Grim Hollow: Player's Guide (2024), p.111.</strong> The book text is not included in this public module.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Grim Hollow: Player's Guide",
+      "page": "111",
+      "license": "",
+      "rules": "2024"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "origin",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "activities": {},
+    "enchant": {},
+    "identifier": "convincing-inquisitor"
+  },
+  "flags": {},
+  "effects": [],
+  "folder": null,
+  "sort": 5,
+  "_stats": {
+    "duplicateSource": null,
+    "coreVersion": "14",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": "bhextrasbuilder0",
+    "exportSource": null
+  },
+  "_key": "!items!bhxConvincingInq0"
+}
